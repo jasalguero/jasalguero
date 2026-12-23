@@ -44,12 +44,12 @@ This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
-2. 💪 Opened PR [#12](undefined) in [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
-3. 💪 Opened PR [#11](undefined) in [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
-4. ⬆️ Pushed undefined commit(s) to [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
-5. ⬆️ Pushed undefined commit(s) to [jasalguero/website](https://github.com/jasalguero/website)
+2. ⬆️ Pushed undefined commit(s) to [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
+3. 💪 Opened PR [#12](undefined) in [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
+4. 💪 Opened PR [#11](undefined) in [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
+5. ⬆️ Pushed undefined commit(s) to [jasalguero/canmy_eatthis](https://github.com/jasalguero/canmy_eatthis)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 22nd, 2026, 7:09:13 AM
+Last Updated: Wednesday, December 23rd, 2026, 6:43:44 AM
 <!--RECENT_ACTIVITY:last_update_end-->
